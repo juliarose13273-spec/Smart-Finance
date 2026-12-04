@@ -73,15 +73,19 @@ It integrates a React frontend, Node.js backend, MongoDB database, and Google Ge
 The application follows a client-server architecture.
 
 **Frontend:**
+
 React.js provides the user interface and communicates with the backend through API requests.
 
 **Backend:**
+
 Node.js and Express.js handle authentication, payment management, financial analysis, and AI-related requests.
 
 **Database:**
+
 MongoDB Atlas stores user information and payment records.
 
 **Artificial Intelligence:**
+
 Google Gemini AI provides financial recommendations and chatbot responses.
 
 ### Architecture Flow
@@ -163,30 +167,7 @@ npm run dev
 
 Open the local URL displayed in the terminal to access the application.
 
-## 7. Screenshots
-
-Screenshots of the application can be added here.
-
-Suggested screenshots:
-
-1. Login Page
-2. Registration Page
-3. Dashboard
-4. Payment Management
-5. Payment Calendar
-6. Financial Report
-7. AI Recommendations
-8. AI Chatbot
-
-Example:
-
-```markdown
-![Dashboard](screenshots/dashboard.png)
-```
-
-Create a `screenshots` folder in the project and add the corresponding images.
-
-## 8. Future Enhancements
+## 7. Future Enhancements
 
 - Support for small business financial management.
 - Advanced machine learning-based expense prediction.
@@ -196,16 +177,16 @@ Create a `screenshots` folder in the project and add the corresponding images.
 - Advanced privacy and data protection mechanisms.
 - Real-world testing and performance improvements.
 
-## 9. Project Information
+## 8. Project Information
 
 **Project Name:** Smart Finance  
 **Project Type:** AI-Powered Financial Management System  
 **Frontend:** React.js  
 **Backend:** Node.js and Express.js  
 **Database:** MongoDB Atlas  
-**AI Integration:** Google Gemini AI  
+**AI Integration:** Google Gemini AI
 
-## 10. Conclusion
+## 9. Conclusion
 
 Smart Finance aims to make personal financial management easier, smarter, and more organized. By combining financial tracking, payment reminders, expense analysis, and AI-powered recommendations, the application helps users understand their financial activities and make informed financial decisions.
 
