@@ -1,0 +1,288 @@
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f1f5f9;
+  color: #243247;
+  line-height: 1.6;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button {
+  transition: 0.25s ease;
+}
+
+/* MAIN CONTAINER */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px 20px;
+}
+
+/* LOGIN CARD */
+.login-card {
+  background: white;
+  width: 100%;
+  max-width: 460px;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 35px rgba(30, 60, 90, 0.1);
+  text-align: center;
+}
+
+/* DASHBOARD CARD */
+.app-container:has(.dashboard-menu) .login-card {
+  max-width: 1150px;
+  padding: 40px;
+  text-align: center;
+}
+
+/* LOGO */
+.logo {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+/* HEADINGS */
+h1 {
+  color: #173b65;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+h2 {
+  color: #173b65;
+  font-size: 23px;
+  margin-top: 35px;
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e7edf5;
+}
+
+h3 {
+  color: #245b96;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+.subtitle {
+  color: #778397;
+  font-size: 14px;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.description {
+  color: #778397;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+p {
+  margin-bottom: 8px;
+}
+
+/* LOGIN TABS */
+.tabs {
+  display: flex;
+  background: #eef2f7;
+  padding: 5px;
+  border-radius: 12px;
+  margin: 30px 0;
+}
+
+.tabs button {
+  width: 50%;
+  border: none;
+  padding: 13px;
+  cursor: pointer;
+  background: transparent;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #52647a;
+}
+
+.tabs button.active {
+  background: #245b96;
+  color: white;
+  box-shadow: 0 4px 10px rgba(36, 91, 150, 0.2);
+}
+
+/* INPUTS */
+.input-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #34445a;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #d9e1ec;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  background: #fff;
+  color: #243247;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #245b96;
+  box-shadow: 0 0 0 3px rgba(36, 91, 150, 0.1);
+}
+
+/* BUTTONS */
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background: #245b96;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background: #173b65;
+  transform: translateY(-1px);
+}
+
+.submit-btn:disabled {
+  background: #9aadc2;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* LOGIN SWITCH */
+.switch-text {
+  margin-top: 22px;
+  font-size: 14px;
+  color: #66758a;
+}
+
+.switch-text span {
+  color: #245b96;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.switch-text span:hover {
+  text-decoration: underline;
+}
+
+/* DASHBOARD MENU AND SUMMARY */
+.dashboard-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin: 20px 0;
+}
+
+/* DASHBOARD CARDS */
+.dashboard-item {
+  background: #f8fafc;
+  border: 1px solid #e2eaf3;
+  padding: 22px;
+  border-radius: 15px;
+  margin-top: 15px;
+  text-align: left;
+  box-shadow: 0 3px 12px rgba(30, 60, 90, 0.04);
+  overflow-wrap: break-word;
+}
+
+.dashboard-item:hover {
+  border-color: #b8cce3;
+  box-shadow: 0 5px 18px rgba(30, 60, 90, 0.08);
+}
+
+/* DASHBOARD TEXT */
+.dashboard-item p {
+  color: #52647a;
+  font-size: 14px;
+}
+
+.dashboard-item strong {
+  color: #245b96;
+}
+
+/* DASHBOARD RESULT */
+.dashboard-result {
+  background: #edf5ff;
+  border: 1px solid #cfe2fa;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 15px;
+}
+
+/* CHATBOT */
+.dashboard-item input {
+  max-width: 100%;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 35px;
+  color: #9aa6b5;
+  font-size: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #edf0f5;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .app-container {
+    padding: 15px 10px;
+  }
+
+  .login-card {
+    padding: 25px 20px;
+  }
+
+  .app-container:has(.dashboard-menu) .login-card {
+    padding: 25px 18px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  .dashboard-menu {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-item {
+    padding: 18px;
+  }
+}
